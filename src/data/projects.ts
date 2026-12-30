@@ -66,13 +66,13 @@ export const projects: Project[] = [
         type: ProjectType.School,
         url: 'https://wikiguessr.wiibleyde.dev/',
         repoUrl: 'https://github.com/Wiibleyde/WikiGuessr',
-        tags: ['WikiGuessr', 'Pédantix', 'Next.js', 'TailwindCSS', 'Typescript', 'Docker', 'Github Actions'],
+        tags: ['WikiGuessr', 'Pédantix', 'TanStack Start', 'TailwindCSS', 'Typescript', 'Docker', 'Github Actions'],
         image: WikiGuessrBanner.src,
     },
     {
         title: 'Régie lumière FiveM',
         description:
-            'Régie lumière pour des concerts. Aide : [JusteKal](https://mapping.justekal.be), [Waytostars](https://github.com/waytostars) et [FailyV](https://x.com/FailyV_GTARP)).',
+            'Régie lumière pour des concerts. Aide : JusteKal, [Waytostars](https://github.com/waytostars) et [FailyV](https://x.com/FailyV_GTARP).',
         type: ProjectType.Personal,
         image: LightManager.src,
         tags: ['FiveM', 'TypeScript', 'GTARP', 'Régie', 'Lumière', 'Concert', 'FailyV'],
@@ -156,11 +156,11 @@ export const projects: Project[] = [
         title: 'Eve',
         cv: true,
         description:
-            "Eve est un bot [Discord](https://discord.com/) pour les serveurs Discord fait en Typescript. Consultez les [conditions d'utilisation](/eve/tos).",
+            "Bot [Discord](https://discord.com/) écrit en Go : musique, quiz, anniversaires et alertes Twitch. Voir les [conditions d'utilisation](/eve/tos).",
         type: ProjectType.Personal,
         repoUrl: 'https://github.com/Wiibleyde/Eve',
         image: EveBanner.src,
-        tags: ['Discord.js', 'Bot', 'Typescript', 'Node.js', 'Prisma'],
+        tags: ['Go', 'Discord', 'Bot', 'PostgreSQL', 'Lavalink'],
     },
     {
         title: 'Script Caméra pour FiveM (GTA)',

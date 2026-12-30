@@ -24,7 +24,7 @@ Bienvenue sur Eve, un bot Discord développé par Wiibleyde. En utilisant ce bot
 En accédant et en utilisant Eve, vous acceptez ces conditions d'utilisation. Si vous n'êtes pas d'accord, veuillez ne pas utiliser ce bot.
 
 ## 2. Utilisation du bot
-- Eve est un bot Discord développé en TypeScript avec Discord.js et Prisma.
+- Eve est un bot Discord développé en Go avec disgo et PostgreSQL.
 - Le bot est hébergé sur un serveur personnel situé chez le développeur.
 - Vous êtes responsable de votre utilisation du bot et de votre conformité aux règles de Discord.
 
