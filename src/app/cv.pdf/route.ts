@@ -266,10 +266,12 @@ export async function GET() {
         const link = url?.replace(/^https?:\/\//, '').replace(/\/$/, '');
         within(left + pad, right - pad, left + pad, () => {
             y -= pad + 6.5;
-            text(project.type, left, y, mono, 6.5, ZINC_500);
+            const typeWidth = text(project.type, left, y, mono, 6.5, ZINC_500);
             if (url && link) {
-                const width = textRight(link, right, y, mono, 6.5, ZINC_500);
-                linkTo(page, url, right - width, y, width, 6.5);
+                const available = right - left - typeWidth - 6;
+                const size = Math.min(6.5, (6.5 * available) / mono.widthOfTextAtSize(link, 6.5));
+                const width = textRight(link, right, y, mono, size, ZINC_500);
+                linkTo(page, url, right - width, y, width, size);
             }
             y -= 2;
             paragraph(clean(project.title), semibold, 10, ZINC_950, 1.3);

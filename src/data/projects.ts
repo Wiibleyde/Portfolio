@@ -7,6 +7,7 @@ import HopeLogo from '@public/img/projects/hope.png';
 import LexPortLogo from '@public/img/projects/lexport.png';
 import LightManager from '@public/img/projects/light-manager.png';
 import LiveIntelligence from '@public/img/projects/live-intelligence.jpg';
+import LiveCraft from '@public/img/projects/livecraft.png';
 import MindCity from '@public/img/projects/mindcity.jpg';
 import Motus from '@public/img/projects/motus.jpg';
 import RPlaceLogo from '@public/img/projects/rplace-logo.png';
@@ -47,13 +48,24 @@ export const projects: Project[] = [
         tags: ['FiveM', 'Lua', 'Vue.js', 'PHP', 'Symfony', 'MindCityRP'],
     },
     {
+        title: 'LiveCraft',
+        cv: true,
+        description:
+            'Logiciel libre de régie vidéo en direct pour Windows : mélange, enregistrement et streaming. En alpha.',
+        type: ProjectType.Personal,
+        url: 'https://wiibleyde.github.io/LiveCraft/',
+        repoUrl: 'https://github.com/Wiibleyde/LiveCraft',
+        image: LiveCraft.src,
+        tags: ['Rust', 'wgpu', 'FFmpeg', 'egui', 'NDI', 'SRT', 'RTMP', 'Régie', 'Vidéo', 'Live'],
+    },
+    {
         title: 'WikiGuessr',
         cv: true,
         description:
             'WikiGuessr est un jeu inspiré de [Pédantix](https://pedantix.certitudes.org/) où les joueurs doivent deviner la page.',
         type: ProjectType.School,
-        url: 'https://wikiguessr.bonnell.fr/',
-        repoUrl: 'https://github.com/Wiibleyde/BetterWikiGuessr',
+        url: 'https://wikiguessr.wiibleyde.dev/',
+        repoUrl: 'https://github.com/Wiibleyde/WikiGuessr',
         tags: ['WikiGuessr', 'Pédantix', 'Next.js', 'TailwindCSS', 'Typescript', 'Docker', 'Github Actions'],
         image: WikiGuessrBanner.src,
     },
@@ -96,7 +108,6 @@ export const projects: Project[] = [
     },
     {
         title: 'Hope - GTARP (Fermé)',
-        cv: true,
         description:
             'Hope - GTARP est (était 😢) un serveur de jeu sur la plateforme [FiveM](https://fivem.net/). Voir la [vidéo de présentation](https://youtu.be/Q8jP5BC0cXM).',
         type: ProjectType.Personal,
